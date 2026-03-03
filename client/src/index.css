@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', sans-serif;
+    --font-display: 'Space Grotesk', sans-serif;
+
+    /* Dark Theme Core */
+    --background: 240 10% 4%; /* #09090b */
+    --foreground: 0 0% 100%;
+    
+    /* Neon Accents */
+    --primary: 184 100% 50%; /* Cyan/Teal #00f0ff */
+    --primary-foreground: 240 10% 4%;
+    
+    --secondary: 279 100% 57%; /* Purple #b026ff */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 5% 15%;
+    --muted-foreground: 240 5% 65%;
+    
+    --border: 0 0% 100% / 0.08;
+    --card: 0 0% 100% / 0.03;
+    
+    --radius: 1rem;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/[0.02] border border-white/[0.08] backdrop-blur-xl shadow-2xl;
+  }
+
+  .glow-text-primary {
+    text-shadow: 0 0 20px theme('colors.primary.DEFAULT' / 50%);
+  }
+
+  .glow-text-secondary {
+    text-shadow: 0 0 20px theme('colors.secondary.DEFAULT' / 50%);
+  }
+
+  .glow-box-primary {
+    box-shadow: 0 0 30px -5px theme('colors.primary.DEFAULT' / 30%);
+  }
+
+  .glow-box-secondary {
+    box-shadow: 0 0 30px -5px theme('colors.secondary.DEFAULT' / 30%);
+  }
+
+  /* Scanline effect for hero tech card */
+  .scanline {
+    background: linear-gradient(to bottom, transparent 0%, theme('colors.primary.DEFAULT' / 50%) 50%, transparent 100%);
+    animation: scanline 4s linear infinite;
+  }
+
+  .bg-grid-pattern {
+    background-image: 
+      linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(circle at center, black 30%, transparent 80%);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-white/60;
+  }
+  
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+  }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+.animate-marquee-slow {
+  animation: marquee 50s linear infinite;
+}

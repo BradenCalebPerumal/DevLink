@@ -1,0 +1,333 @@
+Create an ultra-modern, premium, single-page website for the business below. The site must feel high-end, corporate, and futuristic (not childish), with heavy but smooth animations and perfect spacing/proportions. The result must be fully responsive and scale cleanly on all screen sizes (desktop, laptop, tablet, mobile). Use HTML + CSS + JavaScript, and ensure the code can be placed into an ASP.NET Core MVC project (Visual Studio Code). Provide complete code with clear file structure and step-by-step setup instructions.
+
+1) Brand + Theme Direction (Must Follow)
+
+Company name: DevLinkSA
+
+Tagline: Software & IT Solutions
+
+Style: Ultra-modern, premium, high-tech, corporate
+
+Background: Dark, clean, minimal, with subtle glassmorphism panels
+
+Accent colors: match logo vibe:
+
+Cyan/Teal glow (primary)
+
+Purple glow (secondary)
+
+Optional subtle mint/green highlights
+
+Typography: modern (e.g., Manrope / Inter / Space Grotesk) with strong hierarchy
+
+Animations: smooth, professional, no lag, optimized for performance
+
+Effects: subtle neon glow, glass cards, soft shadows, grid overlay, ambient blobs
+
+Must pass “professional corporate” test: do not overdo effects
+
+2) Technical Requirements (Non-Negotiable)
+
+Single page with section anchors (no page reload)
+
+Sticky glass navbar with:
+
+Logo left
+
+Links: About, Services (dropdown), Process, Industries, Work/Showcase, Contact
+
+CTA button: “Get a Quote” or “Contact”
+
+Navbar must collapse into a hamburger menu on tablet/mobile
+
+Services must be:
+
+Dropdown in navbar (expand)
+
+Clicking a service must smooth-scroll to that exact service section
+
+Smooth scroll must include offset for sticky navbar
+
+Add scroll reveal animations for sections/cards (IntersectionObserver)
+
+Add micro-interactions:
+
+Hover lift/glow on cards/buttons
+
+Button shimmer or subtle gradient movement
+
+Must support:
+
+320px width phones → up to 4K screens
+
+Proper spacing, no overlapping, no horizontal scrolling
+
+Must respect prefers-reduced-motion
+
+Must be fast (no heavy libraries required)
+
+Use semantic HTML and accessible navigation (keyboard-friendly, aria attributes)
+
+3) Sections (Single Page Layout)
+
+Build these sections in this order with correct proportions and spacing:
+
+A) HERO (High Impact)
+
+Full hero area with:
+
+headline: “Premium Digital Solutions for Business Growth”
+
+subheading: “Websites, apps, integrations, and SEO — built modern, fast, and scalable.”
+
+Primary CTA: “Get a Quote”
+
+Secondary CTA: “Explore Services”
+
+Add an animated ticker/marquee below CTAs that loops:
+
+Business Websites • Landing Pages • Booking Systems • E-commerce • Custom Apps • WhatsApp & Payment Integrations • SEO • Hosting
+
+Add a hero right-side “tech card” visual:
+
+Glass panel with animated scanline / small bars / nodes
+
+Looks like a dashboard preview (no real data needed)
+
+B) ABOUT / OVERVIEW
+
+Short company overview in a 2–3 card layout:
+
+Mission
+
+Goals
+
+Strategy / Approach
+
+Use clean text, corporate tone
+
+C) SERVICES (Main Section)
+
+Services grid of premium cards (8 services):
+
+Business Websites
+
+Landing Pages
+
+Booking Systems
+
+E-commerce
+
+Custom Apps
+
+WhatsApp & Payment Integrations
+
+SEO
+
+Hosting
+
+Each card must link to its service detail anchor below
+
+Below the grid, create service detail blocks (one per service) with:
+
+Title, short description
+
+“Feature chips” line (e.g., Mobile-first, Fast, SEO-ready, Secure)
+
+Each detail block must have an id that matches navbar dropdown links:
+
+service-websites, service-landing, etc.
+
+D) PROCESS / TIMELINE
+
+A sleek vertical or horizontal timeline with steps:
+
+Discovery
+
+Planning
+
+Development
+
+Testing
+
+Deployment
+
+Optimization
+
+Each step has a number badge and short explanation
+
+Animate steps in on scroll
+
+E) INDUSTRIES / WHO WE SERVE
+
+Add a ticker/marquee section showing industries:
+
+Barbers • Restaurants • Tutors • Cleaning Services • Automotive • Retail • Booking Businesses • E-commerce Businesses • Service Businesses
+
+Add 3 “value cards” below (premium look):
+
+Premium UI that converts
+
+Animations that guide attention
+
+Scalable codebase & integrations
+
+F) WORK / SHOWCASE (Optional but recommended)
+
+A clean “Recent Work / Capabilities” section with 3–6 mock showcase tiles
+
+Use placeholders (no real client names)
+
+Each tile has hover effects and tags (UI/UX, Automation, SEO, Integrations)
+
+G) CONTACT (Professional + Functional)
+
+Two-column contact section:
+
+Left: contact details
+
+Right: contact form
+
+Contact details:
+
+Email: director@devlinksa.co.za
+
+Location: Durban, South Africa
+
+Directors:
+
+Braden Caleb Perumal | +27 67 137 0027
+
+Nikhile Reddy | +27 65 971 5164
+
+Contact form fields:
+
+Full Name
+
+Email
+
+Phone (optional)
+
+Service (dropdown)
+
+Message
+
+Form must have:
+
+Proper validation UI states
+
+Success message placeholder (front-end ok)
+
+Provide a simple approach to wire it to an ASP.NET MVC POST later
+
+H) FOOTER (Fancy + Premium)
+
+Must include:
+
+Logo + short tagline
+
+Quick links
+
+Contact details
+
+Copyright
+
+A glowing Back to Top button
+
+Footer must look premium and not empty
+
+4) Animation & Interaction Specs
+
+Implement:
+
+Section reveal animation on scroll (fade + translate)
+
+Nav dropdown animation (smooth open/close)
+
+Ticker/marquee animation (infinite loop)
+
+Background ambient blobs drifting slowly (subtle)
+
+CTA buttons: hover glow + slight lift
+
+Service cards: hover lift + border glow
+
+Add a small “scroll progress indicator” at top or side (optional but premium)
+
+Ensure animations are smooth and not janky on mobile
+
+5) Responsiveness Rules (Very Important)
+
+Desktop: balanced layout, hero split left/right
+
+Tablet: hero stacks cleanly, nav becomes hamburger
+
+Mobile:
+
+No tiny text; readable typography
+
+Buttons full-width or well-spaced
+
+Cards stack 1 per row
+
+Dropdown services usable inside hamburger menu
+
+Must maintain good spacing and consistent rhythm:
+
+Use container max-width ~1100–1200px
+
+Use consistent padding (section spacing like 80–100px desktop, 50–70px mobile)
+
+Avoid cramped UI
+
+6) Deliverables Required From You
+
+Output:
+
+Full file structure (example):
+
+/Views/Home/Index.cshtml (or index.html)
+
+/wwwroot/css/site.css
+
+/wwwroot/js/site.js
+
+/wwwroot/assets/logo.png placeholder path
+
+Full code for each file (complete, not snippets)
+
+Step-by-step instructions to run in Visual Studio Code
+
+Notes on where to replace logo and text
+
+Ensure code is clean, commented, and production-ready
+
+7) Content Rules
+
+Keep copy professional, clear, and corporate
+
+No fake testimonials
+
+No unrealistic claims
+
+Use confident but honest service descriptions
+
+Maintain a premium tech tone
+
+8) Final Quality Standard
+
+The final website must look like a premium tech agency site:
+
+High-end layout
+
+Excellent typography
+
+Smooth motion
+
+Strong CTA placement
+
+Perfect spacing
+
+Fully responsive
+
+“Wow” factor without being messy
